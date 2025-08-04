@@ -1,0 +1,13 @@
+{
+  "name": "daily-task-manager-privacy",
+  "version": "1.0.0",
+  "description": "Privacy Policy for Daily Task Manager App",
+  "main": "privacy_policy.html",
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "start": "echo 'Deploy to Vercel'"
+  },
+  "keywords": ["privacy", "policy", "daily-task-manager"],
+  "author": "Daily Task Manager",
+  "license": "MIT"
+} 
